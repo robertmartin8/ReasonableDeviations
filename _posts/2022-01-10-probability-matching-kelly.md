@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/prob_matching/strat_comparison.png
 title: Probability matching and Kelly betting
 category: finance
 ---

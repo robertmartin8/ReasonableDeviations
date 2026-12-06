@@ -1,0 +1,11 @@
+{%- assign post_tags = include.post.tags | push: include.post.category | compact | uniq -%}
+{%- assign minutes = include.body | strip_html | number_of_words | divided_by: 200 | at_least: 1 | at_most: 25 -%}
+{%- capture date_and_time -%}
+<time datetime="{{ include.post.date | date: '%Y-%m-%d' }}">{{ include.post.date | date_to_string }}</time> &middot; {{ minutes }} min read
+{%- endcapture -%}
+{% if include.card %}
+  <span>{{ date_and_time }}</span>
+  {% if post_tags.size > 0 %}<span class="card-tags">{{ post_tags | join: " · " | escape }}</span>{% endif %}
+{% else %}
+  {{ date_and_time }}{% if post_tags.size > 0 %} <span class="meta-category">[ {{ post_tags | join: ", " | escape }} ]</span>{% endif %}
+{% endif %}

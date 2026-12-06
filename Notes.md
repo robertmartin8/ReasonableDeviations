@@ -109,7 +109,7 @@ These notes were made following the free [Warwick notes](https://bcgts.wordpress
 
 Link: [Introduction to Boosted trees]({{ site.imageurl }}../notes/intro_boosted_trees.pdf).
 
-As I have mentioned elsewhere, for a period I became very interested in gradient tree boosting, particularly XGBoost – a review can be found in [this post]({{ site.baseurl }}{% post_url 2017-10-10-gradient-tree-boosting %}). One of the best expositions of XGBoost was some informal [slides](https://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf), made by its creator, Tianqi Chen. I think it's well worth a little bit of effort to understand XGBoost, because it is a very powerful algorithm.
+As I have mentioned elsewhere, for a period I became very interested in gradient tree boosting, particularly XGBoost – a review can be found in [this post](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2017-10-10-gradient-tree-boosting.md). One of the best expositions of XGBoost was some informal [slides](https://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf), made by its creator, Tianqi Chen. I think it's well worth a little bit of effort to understand XGBoost, because it is a very powerful algorithm.
 
 ### Valuation Workshop
 

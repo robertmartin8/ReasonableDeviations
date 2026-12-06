@@ -1,14 +1,15 @@
 ---
 layout: post
+cover: /assets/images/automata_evolution/density_task.png
 title: Evolving cellular automata to solve problems, part 1
-category: programming
+category: science
 ---
 
 Recently I finished reading [*Complexity: A Guided Tour*](https://www.goodreads.com/book/show/5597902-complexity), by Melanie Mitchell, which reminded me a lot of [*Gödel, Escher Bach*](https://en.wikipedia.org/wiki/G%C3%B6del,_Escher,_Bach) (indeed, the book is dedicated to Douglas Hofstadter). It has reminded me that **emergence** is an incredibly fascinating concept -- simple individual units somehow coming together to result in complex behaviour that cannot really be explained in terms of the components. In this post, we analyse the emergent behaviour of a cellular automaton and attempt to use it to solve a simple problem.<!--more--> 
 
 One of the first examples of emergence discussed in the book is the army ant: even in groups of 100, these ants are completely useless and will walk in circles until they die of exhaustion. But in a colony, they show remarkable sophistication and a "superintelligence". I would highly recommend the article [*Army Ants: a Collective Intelligence*]({{ site.url }}/notes/papers/army_ants_collective_intelligence), by Nigel Franks, and this [short David Attenborough clip](https://www.youtube.com/watch?v=JsfiUR0ZzLw) for more information. Apart from ants, Mitchell also makes consistent reference to **cellular automata**, the study of which really led to the growth of complexity science as a distinct field.
 
-Cellular automata (CAs) have managed to divert the attention of many great scientists – Stephen Wolfram considers them the foundation of a "new kind of science". I am clearly not one of these great thinkers, because I have never really understood what the fuss is all about. Although I have written about Conway's Game of Life (a special case of CAs) in a [previous post]({{ site.baseurl }}{% post_url 2017-06-10-conway-python %})), I admit that I was more interested in the implementation than in the CAs.
+Cellular automata (CAs) have managed to divert the attention of many great scientists – Stephen Wolfram considers them the foundation of a "new kind of science". I am clearly not one of these great thinkers, because I have never really understood what the fuss is all about. Although I have written about Conway's Game of Life (a special case of CAs) in a [previous post](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2017-06-10-conway-python.md)), I admit that I was more interested in the implementation than in the CAs.
 
 But *Complexity* has given me a fascinating new perspective. In Chapter 11, Mitchell introduces the idea that CAs can be designed (or should I say evolved) to solve computational tasks. Although it is widely known that the Game of Life is Turing-complete (arguably more interesting than Mitchell's idea), this always felt far too abstract for me to appreciate – the proof relies on a demonstration that some logic gates can be emulated, rather than actually constructing a nontrivial program. However, in [*Evolving Cellular Automata with Genetic Algorithms*]({{ site.url }}/notes/papers/evolving_cellular_automata) (the journal article on which Chapter 11 is based), Mitchell and coauthors tangibly demonstrate that genetic algorithms can be used to evolve a CA to perform a simple but nontrivial task.
 

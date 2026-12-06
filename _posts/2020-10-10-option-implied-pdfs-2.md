@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/options/butterfly_vs_breeden.png
 title: Option-implied probability distributions, part 2
 category: finance
 ---

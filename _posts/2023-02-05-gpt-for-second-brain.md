@@ -1,7 +1,9 @@
 ---
 layout: post
+cover: /assets/images/nmr/word2vec.png
 title: "Man and machine: GPT for second brains"
 category: productivity
+tags: [AI]
 ---
 
 In this post, I discuss how I used GPT embeddings to build a smart search tool for my second brain note-taking system.
@@ -84,7 +86,7 @@ The core workflow for semantic search is very straightforward – it’s basical
 Here’s ChatGPT’s explanation, which is a bit more detailed. 
 
 <center>
-<img src="{{ site.imageurl }}nmr/gpt_embedding_explanation.png" style="width:80%;"/>
+<img src="{{ site.imageurl }}nmr/gpt_embedding_explanation.png" style="width:65%;"/>
 </center>
 
 
@@ -108,7 +110,7 @@ The code is on [GitHub](https://github.com/robertmartin8/MolecularNotes/blob/mas
 Because Obsidian notes are flat files, it’s simple to write a python script to walk through the Obsidian vault to get all the notes into python. I asked ChatGPT to do it for me:
 
 <center>
-<img src="{{ site.imageurl }}nmr/gpt_code_explanation.png" style="width:80%;"/>
+<img src="{{ site.imageurl }}nmr/gpt_code_explanation.png" style="width:65%;"/>
 </center>
 
 The result of this step is a dictionary representation of my entire Obsidian vault, mapping the note name and chapter to the note text.
@@ -172,7 +174,7 @@ def embed(notes: dict[(str, str), str]) -> pd.DataFrame:
 I wrote a utility function to compute the cost of embedding a list of notes and requesting user confirmation before executing. Training on 1000+ notes only cost 7 cents!
 
 <center>
-<img src="{{ site.imageurl }}nmr/build_preview.png" style="width:70%;"/>
+<img src="{{ site.imageurl }}nmr/build_preview.png" style="width:60%;"/>
 </center>
 
 I then used the same `get_embedding` function to process the query string, before computing the cosine distance against the note embeddings in the dataframe:

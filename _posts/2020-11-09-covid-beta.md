@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: COVID-19 Beta
 category: quant

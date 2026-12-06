@@ -1,5 +1,5 @@
 ---
 layout: category
-title: "Category: Programming"
-category: programming
+title: "Category: Science"
+category: science
 ---

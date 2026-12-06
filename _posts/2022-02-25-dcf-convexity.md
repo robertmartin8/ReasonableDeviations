@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/dcf_convexity/dcf_a.png
 title: Convexity in DCFs
 category: finance
 ---

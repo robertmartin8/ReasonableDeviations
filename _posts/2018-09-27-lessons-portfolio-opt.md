@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Portfolio optimisation: lessons learnt"
 category: quant

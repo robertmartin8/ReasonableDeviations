@@ -36,7 +36,7 @@ Relevant links:
 
 - [GitHub repo](https://github.com/robertmartin8/PyPortfolioOpt)
 - [Docs](https://pyportfolioopt.readthedocs.io/)
-- [Post: Portfolio Optimisation Lessons Learnt]({{ site.baseurl }}{% post_url 2018-09-27-lessons-portfolio-opt %})
+- [Post: Portfolio Optimisation Lessons Learnt](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2018-09-27-lessons-portfolio-opt.md)
 
 <hr>
 
@@ -74,9 +74,9 @@ I later released an open-source educational version of the project called Machin
 Relevant links:
 
 - [GitHub repo](https://github.com/robertmartin8/machinelearningstocks)
-- [Post: DIY MachineLearningStocks]({{ site.baseurl }}{% post_url 2018-03-10-mlstocks-edu %})
-- [Post: Learning Machine Learning]({{ site.baseurl }}{% post_url 2017-12-28-learning-ml %})
-- [Post: Automating the download of historical stock price data from yahoo finance]({{ site.baseurl }}{% post_url 2017-07-30-yahoo-historical-prices %})
+- [Post: DIY MachineLearningStocks](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2018-03-10-mlstocks-edu.md)
+- [Post: Learning Machine Learning](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2017-12-28-learning-ml.md)
+- [Post: Automating the download of historical stock price data from yahoo finance](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2017-07-30-yahoo-historical-prices.md)
 
 <hr>
 
@@ -89,7 +89,7 @@ All said, our functional proof-of-concept was very well received by both technol
 Relevant links:
 
 - [LinkedIn page](https://www.linkedin.com/company/hypervault/)
-- [Post: What we learnt building an enterprise blockchain startup]({{ site.baseurl }}{% post_url 2019-09-01-what-we-learnt-enterprise-blockchain %})
+- [Post: What we learnt building an enterprise blockchain startup](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2019-09-01-what-we-learnt-enterprise-blockchain.md)
 
 <hr>
 
@@ -120,6 +120,6 @@ Relevant links:
 
 [pValuation](https://github.com/robertmartin8/pValuation) is a project for which I had grand but unfulfilled ambitions. The idea was for it to be a collection of investigations into different aspects of quantamental finance (or rather, supporting code for writeups on this blog). While I had several investigations planned (technically still in the pipeline), these have been shelved for the time being. Some of the stuff that I did manage to get done:
 
-- [Understanding the market's expectations of COVID-19]({{ site.baseurl }}{% post_url 2020-03-25-coronavirus-equity-expectations %}) and [code](https://github.com/robertmartin8/pValuation/blob/master/MarketImpliedSurfaces/MarketImpliedSurfaces2.ipynb). 
+- [Understanding the market's expectations of COVID-19](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2020-03-25-coronavirus-equity-expectations.md) and [code](https://github.com/robertmartin8/pValuation/blob/master/MarketImpliedSurfaces/MarketImpliedSurfaces2.ipynb).
 - [A Tanker Trade]({{ site.baseurl }}{% post_url 2020-04-24-oil-storage %}) and [code](https://github.com/robertmartin8/pValuation/tree/master/OilTankers).
 - [Option-implied probability distributions]({{ site.baseurl }}{% post_url 2020-10-01-option-implied-pdfs %}) and [code](https://github.com/robertmartin8/pValuation/tree/master/ProbabilisticValuation)

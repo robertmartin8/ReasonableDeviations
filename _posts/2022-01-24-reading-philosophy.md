@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/reading/ebbinghaus.png
 title: How I Read Books
 category: productivity
 ---

@@ -1,7 +1,8 @@
 ---
 layout: post
+cover: /assets/images/socialseating/xkcdgraphnumbers.png
 title: Combinatorial optimisation with a pseudo-genetic algorithm
-category: programming
+category: science
 ---
 
 **a python approach to XKCD's Social Seating problem**

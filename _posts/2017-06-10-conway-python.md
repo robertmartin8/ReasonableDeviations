@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: Conway's Game of Life in python
 category: programming

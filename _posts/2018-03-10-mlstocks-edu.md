@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: DIY MachineLearningStocks
 category: machine-learning

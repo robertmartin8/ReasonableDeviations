@@ -1,7 +1,8 @@
 ---
 layout: post
+cover: /assets/images/juliaset/julia_highres.png
 title: 8-bit Julia set art in python
-category: programming
+category: science
 ---
 
 You may have heard a mathematician or physicist (or more likely your maths teacher) describe mathematics as *beautiful*. What could they mean by this? There is just something mysteriously attractive about the purity, complexity, interconnectedness, and underlying truth of it all ("Beauty is truth, 

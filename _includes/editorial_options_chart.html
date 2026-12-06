@@ -1,0 +1,11 @@
+<template id="options-figure">
+    <figure class="interactive payoff">
+      <div class="figure-head"><h3>Long call butterfly at expiry</h3><p>Move the strike to see how the payoff changes.</p></div>
+      <canvas aria-label="Butterfly payoff peaks at the center strike and falls to zero at the two wing strikes." role="img"></canvas>
+      <div class="controls">
+        <label>Center strike <output data-strike></output><input type="range" min="80" max="120" value="100" step="1" data-center></label>
+        <label>Wing width <output data-width></output><input type="range" min="5" max="25" value="15" step="1" data-wing></label>
+      </div>
+      <figcaption>Illustrative gross payoff per share. The spread premium is excluded.</figcaption>
+    </figure>
+  </template>

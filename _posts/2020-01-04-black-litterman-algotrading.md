@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: Black-Litterman allocation in algorithmic trading
 category: quant

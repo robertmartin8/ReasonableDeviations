@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/secondbrain2/graph.png
 title: "Molecular Notes: Practice"
 category: productivity
 ---
@@ -65,7 +66,7 @@ That said, I can completely understand that Obsidian may not be the right app fo
 
 ### Notion
 
-I have written extensively about Notion [elsewhere]({% post_url 2021-09-18-how-i-use-notion %}). I once used Notion to implement Zettelkasten – my first iteration of a Second Brain inspired by Sonke Ahrens*’ How to Take Smart Notes* (my highlights [here](https://robertreads.notion.site/How-to-Take-Smart-Notes-73d4990369204dabb865543214980788)).
+I have written extensively about Notion [elsewhere](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md). I once used Notion to implement Zettelkasten – my first iteration of a Second Brain inspired by Sonke Ahrens*’ How to Take Smart Notes* (my highlights [here](https://robertreads.notion.site/How-to-Take-Smart-Notes-73d4990369204dabb865543214980788)).
 
 Notion is an extremely powerful tool – it’s certainly possible to implement Molecular Notes in Notion and I know several people who happily use it for their Second Brain. I am a heavy user of Notion for PKM (personal knowledge management), but I moved my Second Brain away from Notion for several reasons:
 
@@ -295,7 +296,7 @@ In these cases, I will often directly create an Atom to explain the concept (in 
 
 Podcasts have been an incredibly important learning vector for me. They are an excellent way to add incremental learning to my day – as a rule of thumb, I listen to podcasts any time my body is in use but my brain is not: when I’m at the gym, walking from A to B during a commute, cooking and cleaning, etc. 
 
-There are several types of podcasts, each of which I treat differently (a list of the podcasts I consume can be found [here](https://reasonabledeviations.com/about/#information-diet)). 
+There are several types of podcasts, each of which I treat differently (a list of the podcasts I consume can be found [here](https://github.com/robertmartin8/ReasonableDeviations/blob/df16718773cc286d3aeb108f45f23b8a564c3bea/about.md#information-diet)).
 
 - General news and current affairs (e.g. *All-In*): I don’t make notes on these – I listen to them in the gym and they are primarily for entertainment.
 - General interviews, e.g. *Invest Like the Best*, *Masters in Business*: I occasionally take notes if there is an insight that strongly resonates with me.
@@ -444,6 +445,6 @@ I think one could make this work, provided:
 
 ## Conclusion
 
-Having published these posts on Molecular Notes, along with my two previous posts on [*How I Use Notion*]({% post_url 2021-09-18-how-i-use-notion %}) and [*How I Read Books*]({% post_url 2022-01-24-reading-philosophy %}), I think I’ve said all that I want to say about productivity tools for the time being. Writing about personal productivity always feels somewhat self-indulgent; it inevitably comes down to “this is how I do things – you should do it too!”.
+Having published these posts on Molecular Notes, along with my two previous posts on [*How I Use Notion*](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md) and [*How I Read Books*]({% post_url 2022-01-24-reading-philosophy %}), I think I’ve said all that I want to say about productivity tools for the time being. Writing about personal productivity always feels somewhat self-indulgent; it inevitably comes down to “this is how I do things – you should do it too!”.
 
 Thanks to Niamh Q, Callum M, Shiv G, Lyra G, Cedric C, Joseph C for the discussions and inspiration. Writing these posts has given me a great excuse to nerd out about productivity tools and human-computer interaction with you clever people!

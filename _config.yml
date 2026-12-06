@@ -1,5 +1,4 @@
 # Dependencies
-plugins: [jekyll-paginate]
 
 # Features
 excerpt_separator: <!--more-->
@@ -34,9 +33,10 @@ social:
     # twitter: https://twitter.com/robertmartin88
 
 # Structure
-paginate:         10
 
 collections:
   notes:
       output: true
       permalink: /notes/:path/
+
+exclude: [design-preview, vendor, Gemfile, Gemfile.lock, README.md]

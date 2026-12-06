@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: editorial_page
 title: About
 order: 4
 ---

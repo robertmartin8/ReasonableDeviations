@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: "Implementing k-means clustering from scratch in C++"
 category: programming

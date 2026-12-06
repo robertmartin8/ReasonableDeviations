@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/secondbrain1/logo_big.png
 title: "Molecular Notes: Principles"
 category: productivity
 ---
@@ -62,7 +63,7 @@ My definition:
 
 > **A Second Brain is a system for consuming and interacting with information (specifically, concepts and ideas) that I care about.**
 
-The way I define it, a Second Brain is a subset of “personal knowledge management” (PKM) – my definition does *not* include stuff like todos, goals, and plans. I bucket those under task management and project management instead (see my [post](https://reasonabledeviations.com/2021/09/18/how-i-use-notion/) on using Notion for these aspects of PKM). Note: this isn’t universal. Some people choose to include task management within their Second Brain, but I think it’s useful to think of them separately because the techniques and software tools used for Second Brains are quite different to the other verticals within PKM. 
+The way I define it, a Second Brain is a subset of “personal knowledge management” (PKM) – my definition does *not* include stuff like todos, goals, and plans. I bucket those under task management and project management instead (see my [post](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md) on using Notion for these aspects of PKM). Note: this isn’t universal. Some people choose to include task management within their Second Brain, but I think it’s useful to think of them separately because the techniques and software tools used for Second Brains are quite different to the other verticals within PKM.
 
 
 <center>
@@ -160,7 +161,7 @@ A Second Brain system should allow me to learn from textbooks, online courses, a
 
 Over the past several years, I have experimented with different note-taking approaches, ripping my systems to shreds and starting again on numerous occasions. I finally settled on a system that I have come to call **Molecular Notes**.
 
-I want to emphasise that Molecular Notes is an *emergent* system – it evolved from many little refinements over the past couple of years, rather than being designed top-down to meet the objectives I laid out earlier. On the one hand, this leads to a more stable and robust system (as is generally true for emergent systems). On the other hand, in writing this post I have found that the emergent nature of the system often makes it surprisingly hard to explain. I will do my best, but if you find some aspects of it unintelligible, the fault is my own. Please send me an [email](https://reasonabledeviations.com/about/#get-in-touch) with the offending paragraph and I’ll try to reword it!
+I want to emphasise that Molecular Notes is an *emergent* system – it evolved from many little refinements over the past couple of years, rather than being designed top-down to meet the objectives I laid out earlier. On the one hand, this leads to a more stable and robust system (as is generally true for emergent systems). On the other hand, in writing this post I have found that the emergent nature of the system often makes it surprisingly hard to explain. I will do my best, but if you find some aspects of it unintelligible, the fault is my own. Please send me an [email](mailto:{{ site.author.email }}) with the offending paragraph and I’ll try to reword it!
 
 The three primitives in Molecular Notes are:
 

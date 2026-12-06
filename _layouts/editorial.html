@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title | escape }} · {% endif %}{{ site.title | escape }}</title>
+  <link rel="icon" href="{{ '/assets/delta-tab.png' | relative_url }}?v=2">
+  <link rel="apple-touch-icon" href="{{ '/assets/delta-tab.png' | relative_url }}?v=2">
+  <link rel="alternate" type="application/atom+xml" title="RSS" href="{{ '/atom.xml' | relative_url }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&amp;display=swap">
+  <link rel="stylesheet" href="{{ '/css/editorial.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/css/syntax.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/editorial.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/blog.js' | relative_url }}"></script>
+  {% if page.layout == "post" %}
+  <script>
+    window.MathJax = { tex: { inlineMath: [["$", "$"], ["\\(", "\\)"]], displayMath: [["$$", "$$"], ["\\[", "\\]"]], tags: "ams" } };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+  {% endif %}
+</head>
+<body class="published-editorial" data-style="centered" data-font="">
+  {% include editorial_masthead.html %}
+  <main>
+    {{ content }}
+  </main>
+</body>
+</html>

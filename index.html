@@ -1,48 +1,19 @@
 ---
-layout: default
-title: Home
+layout: editorial
 ---
-
-<div class="posts">
-    {% for post in paginator.posts %}
-    <div class="post">
-      <h1 align="center" class="post-title">
-        <a href="{{ post.url }}">
-          {{ post.title }}
-        </a>
-      </h1>
-      <!-- Metadata -->
-      <div>
-          <span style="display: inline" class="post-date" title="Estimated read time">
-              {{ post.date | date_to_string }} &middot; 
-               {% assign words = post.content | strip_html | number_of_words %}{{ words | divided_by:200 | at_most:25 }} min read
-           </span>
-           &emsp;
-           <span style="display:inline">[
-               {% capture category_name %}{{ post.category }}{% endcapture %}
-               <a href="/category/{{ category_name }}">{{ category_name}}</a>
-           ]</span>
+<section class="blog compact-index" aria-label="Blog">
+  <h1 class="visually-hidden">Blog</h1>
+  <div class="index-controls"></div>
+  <div class="post-list">
+  {% for post in site.posts %}
+    {% assign filter_tags = post.tags | push: post.category | compact | uniq %}
+    <article class="story" data-tags="{{ filter_tags | jsonify | escape }}">
+      <div class="story-copy">
+        <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="recent-post" hidden>[new]</span></h2>
+        <div class="card-meta">{% include editorial_post_meta.html post=post body=post.content card=true %}</div>
+        <p>{{ post.excerpt | strip_html | normalize_whitespace | truncatewords: 29 | escape }}</p>
       </div>
-      <br>
-      {{ post.excerpt | newline_to_br | newline_to_br | strip_newlines | replace: '<br />', ' ' | strip_html | strip | append: "  <a href='" | append: post.url | append: "'>Read more...</a>"| append: "<br /> <br />" }} 
-     
-    </div>
-    {% endfor %}
-</div>
-
-<div class="pagination">
-  {% if paginator.next_page %}
-    <a class="pagination-item older" href="{{ site.url }}/page{{paginator.next_page}}">Older</a>
-  {% else %}
-    <span class="pagination-item older">Older</span>
-  {% endif %}
-  {% if paginator.previous_page %}
-    {% if paginator.page == 2 %}
-      <a class="pagination-item newer" href="{{ site.url }}">Newer</a>
-    {% else %}
-      <a class="pagination-item newer" href="{{ site.url }}/page{{paginator.previous_page}}">Newer</a>
-    {% endif %}
-  {% else %}
-    <span class="pagination-item newer">Newer</span>
-  {% endif %}
-</div>
+    </article>
+  {% endfor %}
+  </div>
+</section>

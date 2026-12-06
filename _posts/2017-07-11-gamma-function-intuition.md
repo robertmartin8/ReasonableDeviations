@@ -1,4 +1,5 @@
 ---
+published: false
 layout: post
 title: Intuiting the gamma function, part 1
 category: maths

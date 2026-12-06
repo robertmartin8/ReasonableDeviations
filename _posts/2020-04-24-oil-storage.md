@@ -1,5 +1,6 @@
 ---
 layout: post
+cover: /assets/images/oil_tankers/futures_curve.png
 title: A Tanker Trade
 category: finance
 ---
