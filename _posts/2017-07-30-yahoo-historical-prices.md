@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Retrieving historical stock prices from Yahoo Finance with no API 
 category: quant

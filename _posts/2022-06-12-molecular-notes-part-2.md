@@ -66,7 +66,7 @@ That said, I can completely understand that Obsidian may not be the right app fo
 
 ### Notion
 
-I have written extensively about Notion [elsewhere](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md). I once used Notion to implement Zettelkasten – my first iteration of a Second Brain inspired by Sonke Ahrens*’ How to Take Smart Notes* (my highlights [here](https://robertreads.notion.site/How-to-Take-Smart-Notes-73d4990369204dabb865543214980788)).
+I have written extensively about Notion [elsewhere]({{ site.baseurl }}{% post_url 2021-09-18-how-i-use-notion %}). I once used Notion to implement Zettelkasten – my first iteration of a Second Brain inspired by Sonke Ahrens*’ How to Take Smart Notes* (my highlights [here](https://robertreads.notion.site/How-to-Take-Smart-Notes-73d4990369204dabb865543214980788)).
 
 Notion is an extremely powerful tool – it’s certainly possible to implement Molecular Notes in Notion and I know several people who happily use it for their Second Brain. I am a heavy user of Notion for PKM (personal knowledge management), but I moved my Second Brain away from Notion for several reasons:
 
@@ -445,6 +445,6 @@ I think one could make this work, provided:
 
 ## Conclusion
 
-Having published these posts on Molecular Notes, along with my two previous posts on [*How I Use Notion*](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md) and [*How I Read Books*]({% post_url 2022-01-24-reading-philosophy %}), I think I’ve said all that I want to say about productivity tools for the time being. Writing about personal productivity always feels somewhat self-indulgent; it inevitably comes down to “this is how I do things – you should do it too!”.
+Having published these posts on Molecular Notes, along with my two previous posts on [*How I Use Notion*]({{ site.baseurl }}{% post_url 2021-09-18-how-i-use-notion %}) and [*How I Read Books*]({% post_url 2022-01-24-reading-philosophy %}), I think I’ve said all that I want to say about productivity tools for the time being. Writing about personal productivity always feels somewhat self-indulgent; it inevitably comes down to “this is how I do things – you should do it too!”.
 
 Thanks to Niamh Q, Callum M, Shiv G, Lyra G, Cedric C, Joseph C for the discussions and inspiration. Writing these posts has given me a great excuse to nerd out about productivity tools and human-computer interaction with you clever people!

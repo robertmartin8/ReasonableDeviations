@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: How I use Notion
 category: productivity

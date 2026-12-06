@@ -63,7 +63,7 @@ My definition:
 
 > **A Second Brain is a system for consuming and interacting with information (specifically, concepts and ideas) that I care about.**
 
-The way I define it, a Second Brain is a subset of “personal knowledge management” (PKM) – my definition does *not* include stuff like todos, goals, and plans. I bucket those under task management and project management instead (see my [post](https://github.com/robertmartin8/ReasonableDeviations/blob/54bfae13fb7896f33718a1bfddc4c6a9803e425c/_posts/2021-09-18-how-i-use-notion.md) on using Notion for these aspects of PKM). Note: this isn’t universal. Some people choose to include task management within their Second Brain, but I think it’s useful to think of them separately because the techniques and software tools used for Second Brains are quite different to the other verticals within PKM.
+The way I define it, a Second Brain is a subset of “personal knowledge management” (PKM) – my definition does *not* include stuff like todos, goals, and plans. I bucket those under task management and project management instead (see my [post]({{ site.baseurl }}{% post_url 2021-09-18-how-i-use-notion %}) on using Notion for these aspects of PKM). Note: this isn’t universal. Some people choose to include task management within their Second Brain, but I think it’s useful to think of them separately because the techniques and software tools used for Second Brains are quite different to the other verticals within PKM.
 
 
 <center>

@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: "The Big Shorts: what is the smart money betting against?"
 category: finance

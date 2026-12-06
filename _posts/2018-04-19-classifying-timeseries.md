@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Classifying financial time series using Discrete Fourier Transforms
 category: quant

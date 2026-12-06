@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Creating a stock price database with MariaDB and python
 category: quant

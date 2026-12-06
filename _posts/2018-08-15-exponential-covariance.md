@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Exponential Covariance
 category: quant
@@ -74,6 +74,6 @@ This post has presented a modification of the covariance matrix especially suite
 
 I have used the exponential covariance to great effect regarding portfolio optimisation on real assets. Backtested results have affirmed that the exponential covariance matrix strongly outperforms both the sample covariance and shrinkage estimators when applied to minimum variance portfolios. 
 
-At some stage in future, I will consider implementing this in my portfolio optimisation package [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt), but for the time being this post will have to suffice. Please [drop me a note]({{ site.url }}/about/) if you'd like to use the ideas herein for any further research or software.
+At some stage in future, I will consider implementing this in my portfolio optimisation package [PyPortfolioOpt](https://github.com/robertmartin8/PyPortfolioOpt), but for the time being this post will have to suffice. Please [drop me a note](mailto:{{ site.author.email }}) if you'd like to use the ideas herein for any further research or software.
 
 *Update: as of 20/9/18, exponential covariance has been added to PyPortfolioOpt!*

@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Equity Investing Checklist
 category: finance

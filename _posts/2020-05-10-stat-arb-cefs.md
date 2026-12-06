@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Statistical arbitrage in closed-end funds
 category: quant

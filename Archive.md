@@ -1,14 +1,22 @@
 ---
-layout: page
-title: Post archive
-order: 1
+layout: editorial
+title: Archive
+permalink: /Archive/
 ---
 
-{% for post in site.posts %}
-  * {{ post.date | date_to_string }} &raquo;   [{% capture category_name %}{{ post.category }}{% endcapture %}
-        <a style="white-space: nowrap" href="/category/{{ category_name }}">{{ category_name }}</a>
-    ]
-    &raquo;
-    [ {{ post.title }} ]({{ site.url }}{{ post.url }}) &raquo; {% assign words = post.content | strip_html | number_of_words %}
-    {{ words | divided_by:200 | at_most:25 }} mins
-{% endfor %}
+<section class="archive-page">
+  <h1>Archive</h1>
+  {% assign archived_posts = site.posts | where: "archived", true %}
+  {% assign years = archived_posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {% for year in years %}
+  <section class="archive-year">
+    <h2>{{ year.name }}</h2>
+    {% for post in year.items %}
+    <div class="archive-entry">
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date_to_string }}</time>
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</section>

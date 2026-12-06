@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: A critical look at Greenblatt's Magic Formula
 category: quant

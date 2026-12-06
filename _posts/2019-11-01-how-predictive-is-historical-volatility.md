@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: How predictive is the historical volatility?
 category: quant

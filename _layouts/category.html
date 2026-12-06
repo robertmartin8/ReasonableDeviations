@@ -6,6 +6,7 @@ layout: default
 <br>
 <div class="posts">
   {% for post in site.categories[page.category] %}
+    {% if post.archived %}{% continue %}{% endif %}
   <div class="post">
     <h2 align="center" class="post-title">
       <a href="{{ post.url }}">

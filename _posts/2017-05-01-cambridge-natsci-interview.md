@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: The Cambridge Natural Sciences Interview
 category: physics

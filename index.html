@@ -6,6 +6,7 @@ layout: editorial
   <div class="index-controls"></div>
   <div class="post-list">
   {% for post in site.posts %}
+    {% if post.archived %}{% continue %}{% endif %}
     {% assign filter_tags = post.tags | push: post.category | compact | uniq %}
     <article class="story" data-tags="{{ filter_tags | jsonify | escape }}">
       <div class="story-copy">
@@ -15,5 +16,8 @@ layout: editorial
       </div>
     </article>
   {% endfor %}
+  </div>
+  <div class="index-archive-row">
+    <a class="index-archive" href="{{ '/Archive/' | relative_url }}">Archive</a>
   </div>
 </section>

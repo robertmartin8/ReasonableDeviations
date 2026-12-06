@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: Hypothesis testing in quant finance
 category: quant

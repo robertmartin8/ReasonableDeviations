@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: "Rebuilding PyPortfolioOpt: an open source adventure"
 category: programming

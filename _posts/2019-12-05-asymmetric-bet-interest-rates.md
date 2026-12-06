@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: An asymmetric bet on interest rates
 category: finance 

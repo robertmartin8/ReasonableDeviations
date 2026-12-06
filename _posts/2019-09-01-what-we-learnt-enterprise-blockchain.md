@@ -1,5 +1,5 @@
 ---
-published: false
+archived: true
 layout: post
 title: "What we learnt building an enterprise-blockchain startup"
 category: crypto

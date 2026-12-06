@@ -4,6 +4,7 @@ layout: editorial
 <article class="article" {% if page.slug == "option-implied-pdfs" or page.slug == "option-implied-pdfs-2" %}data-options-chart="{{ page.slug }}"{% endif %}>
   <header class="article-heading">
     <h1>{{ page.title | escape }}</h1>
+    {% if page.archived %}<p class="archived-label">Archived post</p>{% endif %}
     <p class="metadata">{% include editorial_post_meta.html post=page body=content %}</p>
   </header>
   {% if page.cover %}
