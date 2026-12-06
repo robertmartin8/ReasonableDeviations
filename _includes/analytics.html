@@ -1,0 +1,4 @@
+{% if jekyll.environment == "production" and site.analytics_measurement_id != "" %}
+  <link rel="stylesheet" href="{{ '/css/analytics.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/analytics.js' | relative_url }}" data-measurement-id="{{ site.analytics_measurement_id | escape }}"></script>
+{% endif %}
