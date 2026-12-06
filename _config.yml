@@ -40,5 +40,3 @@ collections:
       permalink: /notes/:path/
 
 exclude: [design-preview, vendor, Gemfile, Gemfile.lock, README.md]
-
-analytics_measurement_id: G-1DEV7XD3S2
